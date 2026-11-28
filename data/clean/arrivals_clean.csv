@@ -1,0 +1,199 @@
+country,region,year,purpose,visitors
+China,East Asia,2025,Business,301406
+China,East Asia,2025,Others,794002
+China,East Asia,2025,Tourism,8001047
+China,East Asia,2024,Business,277983
+China,East Asia,2024,Others,639244
+China,East Asia,2024,Tourism,6064115
+China,East Asia,2023,Business,219105
+China,East Asia,2023,Others,406329
+China,East Asia,2023,Tourism,1799723
+China,East Asia,2022,Business,26183
+China,East Asia,2022,Others,120090
+China,East Asia,2022,Tourism,42852
+China,East Asia,2021,Business,3836
+China,East Asia,2021,Others,34552
+China,East Asia,2021,Tourism,3851
+China,East Asia,2020,Business,33634
+China,East Asia,2020,Others,170466
+China,East Asia,2020,Tourism,865156
+China,East Asia,2019,Business,373404
+China,East Asia,2019,Others,645490
+China,East Asia,2019,Tourism,8575500
+China,East Asia,2018,Business,369028
+China,East Asia,2018,Others,584833
+China,East Asia,2018,Tourism,7426173
+China,East Asia,2017,Business,366917
+China,East Asia,2017,Others,541161
+China,East Asia,2017,Tourism,6447740
+China,East Asia,2016,Business,361915
+China,East Asia,2016,Others,476524
+China,East Asia,2016,Tourism,5535125
+China,East Asia,2015,Business,333988
+China,East Asia,2015,Others,421781
+China,East Asia,2015,Tourism,4237920
+Hong Kong,East Asia,2025,Business,23634
+Hong Kong,East Asia,2025,Others,26680
+Hong Kong,East Asia,2025,Tourism,2467088
+Hong Kong,East Asia,2024,Business,23549
+Hong Kong,East Asia,2024,Others,22081
+Hong Kong,East Asia,2024,Tourism,2637761
+Hong Kong,East Asia,2023,Business,20216
+Hong Kong,East Asia,2023,Others,16867
+Hong Kong,East Asia,2023,Tourism,2077319
+Hong Kong,East Asia,2022,Business,7037
+Hong Kong,East Asia,2022,Others,5617
+Hong Kong,East Asia,2022,Tourism,256631
+Hong Kong,East Asia,2021,Business,237
+Hong Kong,East Asia,2021,Others,638
+Hong Kong,East Asia,2021,Tourism,377
+Hong Kong,East Asia,2020,Business,4512
+Hong Kong,East Asia,2020,Others,3892
+Hong Kong,East Asia,2020,Tourism,337616
+Hong Kong,East Asia,2019,Business,37852
+Hong Kong,East Asia,2019,Others,15624
+Hong Kong,East Asia,2019,Tourism,2237316
+Hong Kong,East Asia,2018,Business,37548
+Hong Kong,East Asia,2018,Others,13902
+Hong Kong,East Asia,2018,Tourism,2156354
+Hong Kong,East Asia,2017,Business,38916
+Hong Kong,East Asia,2017,Others,11892
+Hong Kong,East Asia,2017,Tourism,2180760
+Hong Kong,East Asia,2016,Business,36819
+Hong Kong,East Asia,2016,Others,9016
+Hong Kong,East Asia,2016,Tourism,1793358
+Hong Kong,East Asia,2015,Business,36796
+Hong Kong,East Asia,2015,Others,6932
+Hong Kong,East Asia,2015,Tourism,1480564
+South Korea,East Asia,2025,Business,175619
+South Korea,East Asia,2025,Others,203707
+South Korea,East Asia,2025,Tourism,9080385
+South Korea,East Asia,2024,Business,185779
+South Korea,East Asia,2024,Others,179304
+South Korea,East Asia,2024,Tourism,8452682
+South Korea,East Asia,2023,Business,173959
+South Korea,East Asia,2023,Others,144312
+South Korea,East Asia,2023,Tourism,6640223
+South Korea,East Asia,2022,Business,78579
+South Korea,East Asia,2022,Others,75344
+South Korea,East Asia,2022,Tourism,858828
+South Korea,East Asia,2021,Business,2241
+South Korea,East Asia,2021,Others,14617
+South Korea,East Asia,2021,Tourism,2089
+South Korea,East Asia,2020,Business,39635
+South Korea,East Asia,2020,Others,57258
+South Korea,East Asia,2020,Tourism,391046
+South Korea,East Asia,2019,Business,312599
+South Korea,East Asia,2019,Others,235055
+South Korea,East Asia,2019,Tourism,5036943
+South Korea,East Asia,2018,Business,356999
+South Korea,East Asia,2018,Others,204141
+South Korea,East Asia,2018,Tourism,6977812
+South Korea,East Asia,2017,Business,366290
+South Korea,East Asia,2017,Others,180820
+South Korea,East Asia,2017,Tourism,6593328
+South Korea,East Asia,2016,Business,334195
+South Korea,East Asia,2016,Others,162580
+South Korea,East Asia,2016,Tourism,4593527
+South Korea,East Asia,2015,Business,336730
+South Korea,East Asia,2015,Others,145757
+South Korea,East Asia,2015,Tourism,3519608
+Taiwan,East Asia,2025,Business,94570
+Taiwan,East Asia,2025,Others,98244
+Taiwan,East Asia,2025,Tourism,6570610
+Taiwan,East Asia,2024,Business,93017
+Taiwan,East Asia,2024,Others,84198
+Taiwan,East Asia,2024,Tourism,5867101
+Taiwan,East Asia,2023,Business,76563
+Taiwan,East Asia,2023,Others,61174
+Taiwan,East Asia,2023,Tourism,4064697
+Taiwan,East Asia,2022,Business,23640
+Taiwan,East Asia,2022,Others,21162
+Taiwan,East Asia,2022,Tourism,286295
+Taiwan,East Asia,2021,Business,590
+Taiwan,East Asia,2021,Others,3836
+Taiwan,East Asia,2021,Tourism,590
+Taiwan,East Asia,2020,Business,15189
+Taiwan,East Asia,2020,Others,30823
+Taiwan,East Asia,2020,Tourism,648464
+Taiwan,East Asia,2019,Business,122722
+Taiwan,East Asia,2019,Others,96222
+Taiwan,East Asia,2019,Tourism,4671658
+Taiwan,East Asia,2018,Business,126929
+Taiwan,East Asia,2018,Others,86243
+Taiwan,East Asia,2018,Tourism,4544086
+Taiwan,East Asia,2017,Business,125149
+Taiwan,East Asia,2017,Others,75628
+Taiwan,East Asia,2017,Tourism,4363276
+Taiwan,East Asia,2016,Business,118754
+Taiwan,East Asia,2016,Others,67199
+Taiwan,East Asia,2016,Tourism,3981559
+Taiwan,East Asia,2015,Business,118696
+Taiwan,East Asia,2015,Others,53230
+Taiwan,East Asia,2015,Tourism,3505149
+United Kingdom,Europe,2025,Business,29457
+United Kingdom,Europe,2025,Others,22390
+United Kingdom,Europe,2025,Tourism,483157
+United Kingdom,Europe,2024,Business,30251
+United Kingdom,Europe,2024,Others,19774
+United Kingdom,Europe,2024,Tourism,387205
+United Kingdom,Europe,2023,Business,29888
+United Kingdom,Europe,2023,Others,16754
+United Kingdom,Europe,2023,Tourism,274840
+United Kingdom,Europe,2022,Business,15454
+United Kingdom,Europe,2022,Others,11512
+United Kingdom,Europe,2022,Tourism,30530
+United Kingdom,Europe,2021,Business,532
+United Kingdom,Europe,2021,Others,2224
+United Kingdom,Europe,2021,Tourism,4538
+United Kingdom,Europe,2020,Business,7248
+United Kingdom,Europe,2020,Others,5998
+United Kingdom,Europe,2020,Tourism,37778
+United Kingdom,Europe,2019,Business,57475
+United Kingdom,Europe,2019,Others,23682
+United Kingdom,Europe,2019,Tourism,343122
+United Kingdom,Europe,2018,Business,54327
+United Kingdom,Europe,2018,Others,22261
+United Kingdom,Europe,2018,Tourism,257391
+United Kingdom,Europe,2017,Business,55324
+United Kingdom,Europe,2017,Others,20890
+United Kingdom,Europe,2017,Tourism,234285
+United Kingdom,Europe,2016,Business,55983
+United Kingdom,Europe,2016,Others,19711
+United Kingdom,Europe,2016,Tourism,216764
+United Kingdom,Europe,2015,Business,56996
+United Kingdom,Europe,2015,Others,19279
+United Kingdom,Europe,2015,Tourism,182213
+United States,North America,2025,Business,120041
+United States,North America,2025,Others,69045
+United States,North America,2025,Tourism,3117737
+United States,North America,2024,Business,123526
+United States,North America,2024,Others,64066
+United States,North America,2024,Tourism,2537002
+United States,North America,2023,Business,119349
+United States,North America,2023,Others,56125
+United States,North America,2023,Tourism,1870380
+United States,North America,2022,Business,58336
+United States,North America,2022,Others,36040
+United States,North America,2022,Tourism,229137
+United States,North America,2021,Business,1294
+United States,North America,2021,Others,10739
+United States,North America,2021,Tourism,7993
+United States,North America,2020,Business,28857
+United States,North America,2020,Others,20925
+United States,North America,2020,Tourism,169525
+United States,North America,2019,Business,216392
+United States,North America,2019,Others,78433
+United States,North America,2019,Tourism,1429036
+United States,North America,2018,Business,219927
+United States,North America,2018,Others,73510
+United States,North America,2018,Tourism,1232970
+United States,North America,2017,Business,218372
+United States,North America,2017,Others,69506
+United States,North America,2017,Tourism,1087086
+United States,North America,2016,Business,213150
+United States,North America,2016,Others,67102
+United States,North America,2016,Tourism,962467
+United States,North America,2015,Business,220022
+United States,North America,2015,Others,63843
+United States,North America,2015,Tourism,749393
