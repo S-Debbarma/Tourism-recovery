@@ -4,6 +4,10 @@ An end-to-end analysis of foreign visitor arrivals to Japan, tracing the collaps
 
 The short version: Japan's inbound tourism didn't just recover, it overshot — 2025 was the highest year on record. But the recovery is lopsided in two ways the headline number hides.
 
+![Power BI dashboard](images/dashboard.png)
+
+*The Power BI dashboard (`reports/tourism.pbix`). The charts further down are rebuilt from the same data in Python.*
+
 ![Foreign visitor arrivals to Japan, 2000–2025](images/national_trend.png)
 
 ## Data
@@ -153,13 +157,13 @@ These come from six markets, not the whole country, and 2025 figures are provisi
 │   └── tourism.sqbpro                             DB Browser for SQLite project
 ├── scripts/
 │   └── make_charts.py                             generates the charts in images/
-├── images/                                        README charts
+├── images/                                        README charts + dashboard screenshot
 └── reports/
     ├── tourism_excel.xlsx                         Excel pivot analysis
     └── tourism.pbix                               Power BI dashboard
 ```
 
-The `.pbix` needs Power BI Desktop to open. The report has a KPI card for total arrivals, a line chart of arrivals by year, a clustered bar of arrivals by country, a donut for market share, a YoY growth table, and a year slicer. `Total Visitors` and `YoY %` are DAX measures.
+The `.pbix` needs Power BI Desktop to open, so the screenshot at the top is there for anyone who just wants to look. The report has a KPI card for total arrivals, a line chart of arrivals by year, a clustered bar of 2025 arrivals by country, a donut for arrivals by region, a YoY growth table, and a country slicer. `Total Visitors` and `YoY %` are DAX measures.
 
 ## Reproduce it
 
